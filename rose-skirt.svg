@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="950" viewBox="0 0 800 950" role="img" aria-labelledby="title desc">
+<title id="title">Rose Pleated Skirt</title>
+<desc id="desc">Stylised fashion product illustration for Rose Pleated Skirt.</desc>
+<rect width="800" height="950" fill="#f8f6f1"/>
+<circle cx="650" cy="160" r="120" fill="#f7e6e8" opacity=".16"/>
+<circle cx="130" cy="790" r="145" fill="#b96676" opacity=".10"/>
+<path d="M315 175 L400 125 L485 175 L555 310 L500 345 L475 290 L490 735 Q400 795 310 735 L325 290 L300 345 L245 310 Z" fill="#b96676"/>
+<path d="M350 165 Q400 230 450 165" fill="none" stroke="#f7e6e8" stroke-width="18"/>
+<path d="M315 475 Q400 515 485 475" fill="none" stroke="#f7e6e8" stroke-width="12" opacity=".8"/>
+<rect x="180" y="820" width="440" height="4" fill="#f7e6e8"/>
+<text x="400" y="875" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="34" fill="#17233d">Rose Pleated Skirt</text>
+</svg>

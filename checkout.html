@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SASE Fashion online clothing store demonstration website.">
+<title>Checkout | SASE Fashion</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/products.js" defer></script><script src="assets/js/script.js" defer></script>
+</head><body><a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container navbar">
+    <a class="logo" href="index.html" aria-label="SASE Fashion home"><img src="assets/images/logo.svg" alt="SASE Fashion"></a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Open navigation">☰</button>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+        <li><a href="coursework.html">Coursework</a></li>
+        <li><a href="cart.html">Cart <span class="cart-count">0</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header><main id="main"><section class="page-banner"><div class="container"><p class="breadcrumb">Home / Checkout</p><h1>Checkout</h1><p>Demonstration only—no real payment information is collected.</p></div></section>
+<section class="section"><div class="container grid grid-2"><div><div class="notice" id="order-success"></div><h2>Shipping information</h2>
+<form id="checkout-form" novalidate>
+<div class="form-grid"><div><label for="first">First name *</label><input id="first" required><span class="error"></span></div><div><label for="last">Last name *</label><input id="last" required><span class="error"></span></div></div>
+<div><label for="email">Email address *</label><input id="email" type="email" required><span class="error"></span></div>
+<div><label for="address">Shipping address *</label><input id="address" required><span class="error"></span></div>
+<div class="form-grid"><div><label for="town">Town/Region *</label><input id="town" required><span class="error"></span></div><div><label for="phone">Telephone *</label><input id="phone" required><span class="error"></span></div></div>
+<div><label for="method">Payment method</label><select id="method"><option>Cash on delivery (simulation)</option><option>Card payment (simulation)</option></select></div>
+<button class="btn btn-dark" type="submit">Place simulated order</button></form></div>
+<aside class="summary"><h2>Your total</h2><div class="summary-row"><span>Subtotal</span><strong id="subtotal">GY$0</strong></div><div class="summary-row"><span>Shipping</span><strong id="shipping">GY$0</strong></div><div class="summary-row total"><span>Total</span><strong id="total">GY$0</strong></div><p class="small">Required fields are validated before submission.</p></aside>
+</div></section></main><footer class="site-footer">
+<div class="container footer-grid">
+  <div><img src="assets/images/logo.svg" alt="SASE Fashion" style="width:180px"><p>A demonstration online clothing store created with HTML5, CSS3 and JavaScript for educational use.</p></div>
+  <div><h3>Quick Links</h3><ul class="footer-links"><li><a href="shop.html">Shop</a></li><li><a href="cart.html">Cart</a></li><li><a href="coursework.html">Coursework</a></li></ul></div>
+  <div><h3>Contact</h3><p>Anna Regina, Essequibo Coast<br>Guyana<br>Tel: 644-2197</p></div>
+</div>
+<div class="container copyright">© 2026 SASE Fashion. Demonstration project—no real payments processed.</div>
+</footer></body></html>

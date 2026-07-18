@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="80" viewBox="0 0 260 80">
+<rect width="260" height="80" rx="12" fill="#17233d"/>
+<path d="M28 55 Q46 17 64 55" fill="none" stroke="#d4af37" stroke-width="5"/>
+<circle cx="46" cy="19" r="5" fill="#d4af37"/>
+<text x="78" y="40" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#fff">SASE</text>
+<text x="78" y="61" font-family="Arial, sans-serif" font-size="15" letter-spacing="3" fill="#d4af37">FASHION</text>
+</svg>
